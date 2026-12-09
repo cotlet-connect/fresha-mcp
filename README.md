@@ -156,7 +156,7 @@ As an API endpoint: Yes. Save the daily read as an endpoint in Cotlet and call i
 
 #### How do I sync my Fresha calendar with Google Calendar and my iPhone calendar, and why doesn't it update?
 
-Partly. Fresha can link an external calendar both ways (Google, Apple, Outlook). When it does not update, Cotlet's agent reads your upcoming Fresha appointments and your Google Calendar and lists the ones that are missing or different.
+Yes. Fresha can link an external calendar both ways (Google, Apple, Outlook). When it does not update, Cotlet's agent reads your upcoming Fresha appointments and your Google Calendar, both signed in in your Cloud Browser, and lists the ones that are missing or different. An automation can run this check every day in the cloud. It only reads.
 
 Ask your agent: "Compare my Fresha appointments for the next 7 days with my Google Calendar and list any that are missing or have a different time."
 
@@ -172,7 +172,7 @@ As an API endpoint: Yes. Save the new-client read as an endpoint in Cotlet and c
 
 #### Can I track Google Ads or Meta Ads conversions from Fresha bookings?
 
-Partly. Fresha lists Meta Pixel and Google Analytics integrations on its pricing page. With Cotlet, your agent reads new bookings in your Fresha account and puts them in a Google Sheet, so you can match them with your ads reports.
+Partly. Fresha lists Meta Pixel and Google Analytics integrations on its pricing page. With Cotlet, your agent reads new bookings in your Fresha account and the conversion numbers in your signed-in Meta Ads or Google Ads, and puts both in a Google Sheet by day. It cannot tell which ad brought each booking.
 
 Ask your agent: "List Fresha bookings from the last 30 days with date, service, price and how the client booked, in one table."
 
@@ -222,7 +222,7 @@ As an API endpoint: Yes. Save the lapsed-client list as an endpoint in Cotlet an
 
 #### Can AI check which clients I was charged the 20% Fresha marketplace fee for even though they came from my own link?
 
-Partly. Fresha lets you download your invoices and fees. With Cotlet, your agent reads those fee lines and the client records in your signed-in Fresha account and lists the clients you think were charged wrongly, so you can send them to Fresha support.
+Yes. Fresha lets you download your invoices and fees. With Cotlet, your agent reads those fee lines and the client records in your signed-in Fresha account and lists the clients you think were charged wrongly, so you can send them to Fresha support. An automation can repeat it each month in the cloud. It only reads.
 
 Ask your agent: "Read my Fresha fee invoices for last month and list each client charged a marketplace fee, with date and amount."
 
@@ -232,7 +232,7 @@ As an API endpoint: Yes. Save the fee read as an endpoint in Cotlet and call it 
 
 #### Can AI prepare my year-end tax summary from Fresha so it matches my P&L?
 
-Partly. Fresha exports reports as PDF, CSV or XLSX and lets you download invoices and fees. With Cotlet, your agent reads those reports for the whole year and builds one summary table you can compare with your P&L. It is not tax advice.
+Yes. Fresha exports reports as PDF, CSV or XLSX and lets you download invoices and fees. With Cotlet, your agent reads those reports for the whole year, and your P&L if it is in QuickBooks signed in in the same browser, and builds one summary table that shows the differences. It is not tax advice.
 
 Ask your agent: "Read my Fresha sales, tips, fees and refunds for this year and build one summary table by month."
 
@@ -264,7 +264,7 @@ As an API endpoint: Yes. Save the export as an endpoint in Cotlet and call it on
 
 #### I'm leaving Fresha. How do I take my clients, consultation forms and reviews with me?
 
-Partly. Fresha exports the client list and reports, but its help centre shows no export for forms and reviews. With Cotlet, your agent opens each client form and review in your signed-in account and saves the text to files you keep.
+Yes. Fresha exports the client list and reports, but its help centre shows no export for forms and reviews. With Cotlet, your agent opens each client form and review in your signed-in account and saves the text to files you keep, with the client list as a CSV. It only reads.
 
 Ask your agent: "Save every Fresha client form and review to files, one per client, plus the client list as CSV."
 
